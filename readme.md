@@ -111,10 +111,11 @@ A Completion Certificate will be issued by CODTECH on the internship end date, s
 
 👨‍💻 Developed By
 
-Name: Muwaz Khan
+Name: Vaibhav Londhe
 Role: Front-End Developer
 Internship: CODTECH
-Intern ID – B01FAAF2AC202E65
+Intern ID – 7D7CB8A382C2A05E
+
 
 
 
